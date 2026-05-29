@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mood Task Manager</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>✨ Mood Task Manager ✨</h1>
+
+        <p class="subtitle">How are you feeling today? 💜</p>
+
+        <form method="POST">
+
+            <button name="mood" value="Happy 😊">Happy 😊</button>
+
+            <button name="mood" value="Sad 😢">Sad 😢</button>
+
+            <button name="mood" value="Anxious 😰">Anxious 😰</button>
+
+            <button name="mood" value="Tired 😴">Tired 😴</button>
+
+            <button name="mood" value="Motivated 💖">Motivated 💖</button>
+
+        </form>
+
+        {% if task %}
+
+        <div class="task-box">
+
+            <h2>🌸 Suggested Task 🌸</h2>
+
+            <p>{{ task }}</p>
+
+        </div>
+
+        {% endif %}
+
+    </div>
+
+</body>
+</html>
